@@ -9,7 +9,7 @@ ROSA-RL is systematically evaluated by comparing RL-based and model-based speed 
 
 ### Cloning the Repository
 ```bash
-git clone git@github.com:ROSA-RL/ROSA-RL.git
+git clone git@github.com:urbanAIthi/ROSA-RL.git
 cd ROSA-RL
 ```
 
